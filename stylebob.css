@@ -1,0 +1,48 @@
+body{
+	font-family: Courier;
+	background-color: black;
+}
+
+h1{
+	background-color: red;
+	color: black;
+	font-family: "Story Script", sans-serif;
+	font-weight: 400;
+	font-style: normal;
+}
+
+h2{
+	background-color: slategrey;
+	color: yellow;
+	text-align:center;
+	font-family: "Story Script", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+p, li{
+	font-size:12px;
+	color: white;
+}
+
+img {
+	height:250;
+}
+
+a{
+	color:white;
+	font-family: "Story Script", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+a:hover{
+	color:black;
+	background-color: yellow;
+}
+
+.story-script-regular {
+  font-family: "Story Script", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}

@@ -1,48 +1,123 @@
+/* Base page setup & centered layout */
 body {
-  background-color: black;
-  color: white;
-  font-size: 24;
-  font-family: tahoma;
-  text-align: left;
+  font-family: "Courier New", Courier, monospace;
+  background-color: #0b132b;
+  color: #f0f4f8;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 35px 24px;
+  line-height: 1.7;
+}
+
+/* Main Page Title */
+h1 {
+  background-color: #b91c1c;
+  color: #ffffff;
+  font-family: "Story Script", cursive, sans-serif;
+  font-weight: 400;
+  font-size: 3rem;
+  text-align: center;
+  padding: 22px;
+  margin-bottom: 20px;
+  border: 2px solid #f4c430;
+  border-radius: 8px;
+  letter-spacing: 1.5px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+}
+
+/* Section Headers */
+h2 {
+  background-color: #1c2541;
+  color: #f4c430;
+  text-align: center;
+  font-family: "Story Script", cursive, sans-serif;
+  font-weight: 400;
+  font-size: 2rem;
+  padding: 12px 20px;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  border-left: 5px solid #b91c1c;
+  border-right: 5px solid #b91c1c;
+  border-radius: 4px;
+}
+
+/* Subheaders */
+h3 {
+  color: #f4c430;
+  font-family: "Story Script", cursive, sans-serif;
+  font-weight: 400;
+  font-size: 1.6rem;
+  margin-top: 28px;
+  margin-bottom: 8px;
+}
+
+/* Paragraphs & Lists */
+p, li {
+  font-size: 16px;
+  color: #e2e8f0;
 }
 
 p {
-  font-size: 18px;
+  margin-bottom: 20px;
 }
 
+ol, ul {
+  background-color: #1c2541;
+  padding: 22px 25px 22px 45px;
+  border-radius: 6px;
+  border: 1px solid #3a506b;
+  margin-bottom: 25px;
+}
 
-h1 {
-  color: red;
-  text-align: center;
-  font-family: verdana;
-  font-size: 72;
+li {
+  margin-bottom: 10px;
+  padding-left: 6px;
+}
+
+li::marker {
+  color: #f4c430;
   font-weight: bold;
 }
 
-h2 {
-  color: red;
-  text-align: center;
-  font-family: verdana;
-  font-size:45;
-  font-weight: bold;
+/* Images */
+img {
+  height: 250px;
+  width: 260px;
+  border-radius: 8px;
+  border: 2px solid #f4c430;
+  margin: 10px 10px 20px 0;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.6);
+  transition: transform 0.25s ease;
 }
 
-/* unvisited link */
-a:link {
-  color: red;
+img:hover {
+  transform: scale(1.03);
 }
 
-/* visited link */
-a:visited {
-  color: green;
+/* Navigation & Links */
+a {
+  display: inline-block;
+  color: #f4c430;
+  background-color: #1c2541;
+  font-family: "Story Script", cursive, sans-serif;
+  font-weight: 400;
+  font-size: 1.35rem;
+  text-decoration: none;
+  padding: 8px 16px;
+  margin: 6px 8px 6px 0;
+  border: 1px solid #f4c430;
+  border-radius: 5px;
+  transition: all 0.2s ease-in-out;
 }
 
-/* mouse over link */
 a:hover {
-  color: hotpink;
+  color: #0b132b;
+  background-color: #f4c430;
 }
 
-/* selected link */
-a:active {
-  color: blue;
+/* Audio Player */
+audio {
+  width: 100%;
+  margin: 12px 0 25px 0;
+  border-radius: 30px;
 }

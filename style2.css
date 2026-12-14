@@ -1,0 +1,128 @@
+/* Base page setup & centered layout */
+body {
+  font-family: "Courier New", Courier, monospace;
+  background-color: #121212;
+  color: #e8e6e3;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  line-height: 1.7;
+}
+
+/* Main Title */
+h1 {
+  background-color: #f5f5f5;
+  color: #121212;
+  font-family: "Story Script", cursive, sans-serif;
+  font-weight: 400;
+  font-size: 3.2rem;
+  text-align: center;
+  padding: 20px;
+  margin-bottom: 35px;
+  border-radius: 6px;
+  letter-spacing: 2px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+}
+
+/* Section Headers */
+h2 {
+  background-color: #2c353d;
+  color: #f4c430;
+  text-align: center;
+  font-family: "Story Script", cursive, sans-serif;
+  font-weight: 400;
+  font-size: 2rem;
+  padding: 12px 20px;
+  margin-top: 45px;
+  margin-bottom: 20px;
+  border-left: 5px solid #f4c430;
+  border-radius: 4px;
+  letter-spacing: 1px;
+}
+
+/* Song Subheader */
+h3 {
+  color: #f4c430;
+  font-family: "Story Script", cursive, sans-serif;
+  font-weight: 400;
+  font-size: 1.5rem;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+/* Paragraphs & Lists */
+p, li {
+  font-size: 16px;
+  color: #e0e0e0;
+}
+
+p {
+  margin-bottom: 25px;
+}
+
+ol, ul {
+  background-color: #1c1c1c;
+  padding: 25px 25px 25px 45px;
+  border-radius: 6px;
+  border: 1px solid #2e2e2e;
+}
+
+li {
+  margin-bottom: 10px;
+  padding-left: 6px;
+}
+
+li::marker {
+  color: #f4c430;
+  font-weight: bold;
+}
+
+/* Images */
+img {
+  height: 230px;
+  width: auto;
+  border-radius: 6px;
+  border: 2px solid #2c353d;
+  margin: 10px 8px 20px 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+img:hover {
+  transform: scale(1.03);
+  border-color: #f4c430;
+}
+
+/* Links */
+a {
+  display: inline-block;
+  color: #f4c430;
+  font-family: "Story Script", cursive, sans-serif;
+  font-weight: 400;
+  font-size: 1.4rem;
+  text-decoration: none;
+  padding: 8px 16px;
+  margin: 10px 0;
+  border: 1px solid #f4c430;
+  border-radius: 4px;
+  transition: all 0.2s ease-in-out;
+}
+
+a:hover {
+  color: #121212;
+  background-color: #f4c430;
+}
+
+/* Audio Players */
+audio {
+  width: 100%;
+  margin: 10px 0 25px 0;
+  border-radius: 30px;
+  filter: invert(90%) hue-rotate(180deg);
+}
+
+.story-script-regular {
+  font-family: "Story Script", cursive, sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
